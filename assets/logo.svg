@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="ARA 629 Central de Automações — painel sinóptico da sala de controle">
+  <rect x="14" y="14" width="212" height="212" rx="22" fill="#1d262f" stroke="#3d4c5a" stroke-width="5"/>
+  <rect x="30" y="30" width="180" height="34" rx="7" fill="#10161d" stroke="#c9a45c" stroke-width="2"/>
+  <text x="120" y="54" text-anchor="middle" font-family="monospace" font-size="21" font-weight="bold" fill="#f0e2c4">ARA 629</text>
+  <!-- grade de lâmpadas-piloto 600-628 (simulação local da demo) -->
+  <g stroke="#0c1116" stroke-width="2">
+    <circle cx="52" cy="96" r="11" fill="#39d353"/><circle cx="88" cy="96" r="11" fill="#39d353"/>
+    <circle cx="124" cy="96" r="11" fill="#39d353"/><circle cx="160" cy="96" r="11" fill="#39d353"/>
+    <circle cx="196" cy="96" r="11" fill="#5a6672"/>
+    <circle cx="52" cy="132" r="11" fill="#39d353"/><circle cx="88" cy="132" r="11" fill="#39d353"/>
+    <circle cx="124" cy="132" r="11" fill="#39d353"/><circle cx="160" cy="132" r="11" fill="#e8a13a"/>
+    <circle cx="196" cy="132" r="11" fill="#39d353"/>
+    <circle cx="52" cy="168" r="11" fill="#39d353"/><circle cx="88" cy="168" r="11" fill="#5a6672"/>
+    <circle cx="124" cy="168" r="11" fill="#39d353"/><circle cx="160" cy="168" r="11" fill="#39d353"/>
+    <circle cx="196" cy="168" r="11" fill="#39d353"/>
+  </g>
+  <path d="M40 202 H200" stroke="#c9a45c" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="120" cy="202" r="6" fill="#c9a45c"/>
+</svg>

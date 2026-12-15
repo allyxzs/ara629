@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" role="img" aria-label="Painel sinóptico da família 6xx">
+<rect width="920" height="560" fill="#141a20"/>
+<rect x="18" y="18" width="884" height="524" rx="14" fill="#1d262f" stroke="#3d4c5a" stroke-width="2"/>
+<text x="44" y="62" font-family="monospace" font-size="24" fill="#e8eef4">ARA 629 · CENTRAL DE AUTOMAÇÕES</text>
+<text x="44" y="88" font-family="monospace" font-size="13" fill="#93a5b5">sala de controle da família 6xx — painel sinóptico 600–628 · lâmpadas: simulação local da demo</text>
+<rect x="30" y="106" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="64" cy="132" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="64" y="162" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">600</text>
+<text x="64" y="174" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Go</text>
+<rect x="112" y="106" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="146" cy="132" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="146" y="162" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">601</text>
+<text x="146" y="174" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">TypeScript</text>
+<rect x="194" y="106" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="228" cy="132" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="228" y="162" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">602</text>
+<text x="228" y="174" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Python</text>
+<rect x="276" y="106" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="310" cy="132" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="310" y="162" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">603</text>
+<text x="310" y="174" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Rust</text>
+<rect x="358" y="106" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="392" cy="132" r="13" fill="#5a6672" stroke="#0c1116" stroke-width="2"/>
+<text x="392" y="162" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">604</text>
+<text x="392" y="174" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Go</text>
+<rect x="440" y="106" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="474" cy="132" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="474" y="162" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">605</text>
+<text x="474" y="174" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">TypeScript</text>
+<rect x="522" y="106" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="556" cy="132" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="556" y="162" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">606</text>
+<text x="556" y="174" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Python</text>
+<rect x="604" y="106" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="638" cy="132" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="638" y="162" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">607</text>
+<text x="638" y="174" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Rust</text>
+<rect x="686" y="106" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="720" cy="132" r="13" fill="#e8a13a" stroke="#0c1116" stroke-width="2"/>
+<text x="720" y="162" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">608</text>
+<text x="720" y="174" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Go</text>
+<rect x="768" y="106" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="802" cy="132" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="802" y="162" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">609</text>
+<text x="802" y="174" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">TypeScript</text>
+<rect x="30" y="192" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="64" cy="218" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="64" y="248" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">610</text>
+<text x="64" y="260" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Python</text>
+<rect x="112" y="192" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="146" cy="218" r="13" fill="#5a6672" stroke="#0c1116" stroke-width="2"/>
+<text x="146" y="248" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">611</text>
+<text x="146" y="260" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Rust</text>
+<rect x="194" y="192" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="228" cy="218" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="228" y="248" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">612</text>
+<text x="228" y="260" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Go</text>
+<rect x="276" y="192" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="310" cy="218" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="310" y="248" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">613</text>
+<text x="310" y="260" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">TypeScript</text>
+<rect x="358" y="192" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="392" cy="218" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="392" y="248" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">614</text>
+<text x="392" y="260" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Python</text>
+<rect x="440" y="192" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="474" cy="218" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="474" y="248" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">615</text>
+<text x="474" y="260" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Rust</text>
+<rect x="522" y="192" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="556" cy="218" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="556" y="248" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">616</text>
+<text x="556" y="260" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Go</text>
+<rect x="604" y="192" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="638" cy="218" r="13" fill="#e8a13a" stroke="#0c1116" stroke-width="2"/>
+<text x="638" y="248" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">617</text>
+<text x="638" y="260" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">TypeScript</text>
+<rect x="686" y="192" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="720" cy="218" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="720" y="248" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">618</text>
+<text x="720" y="260" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Python</text>
+<rect x="768" y="192" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="802" cy="218" r="13" fill="#5a6672" stroke="#0c1116" stroke-width="2"/>
+<text x="802" y="248" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">619</text>
+<text x="802" y="260" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Rust</text>
+<rect x="30" y="278" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="64" cy="304" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="64" y="334" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">620</text>
+<text x="64" y="346" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Go</text>
+<rect x="112" y="278" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="146" cy="304" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="146" y="334" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">621</text>
+<text x="146" y="346" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">TypeScript</text>
+<rect x="194" y="278" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="228" cy="304" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="228" y="334" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">622</text>
+<text x="228" y="346" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Python</text>
+<rect x="276" y="278" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="310" cy="304" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="310" y="334" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">623</text>
+<text x="310" y="346" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Rust</text>
+<rect x="358" y="278" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="392" cy="304" r="13" fill="#e8a13a" stroke="#0c1116" stroke-width="2"/>
+<text x="392" y="334" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">624</text>
+<text x="392" y="346" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Go</text>
+<rect x="440" y="278" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="474" cy="304" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="474" y="334" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">625</text>
+<text x="474" y="346" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">TypeScript</text>
+<rect x="522" y="278" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="556" cy="304" r="13" fill="#5a6672" stroke="#0c1116" stroke-width="2"/>
+<text x="556" y="334" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">626</text>
+<text x="556" y="346" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Python</text>
+<rect x="604" y="278" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="638" cy="304" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="638" y="334" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">627</text>
+<text x="638" y="346" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Rust</text>
+<rect x="686" y="278" width="68" height="72" rx="8" fill="#232f3a" stroke="#3d4c5a"/>
+<circle cx="720" cy="304" r="13" fill="#39d353" stroke="#0c1116" stroke-width="2"/>
+<text x="720" y="334" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8eef4">628</text>
+<text x="720" y="346" text-anchor="middle" font-family="monospace" font-size="8" fill="#93a5b5">Go</text>
+<text x="44" y="404" font-family="monospace" font-size="14" fill="#e8eef4">● 22 online · ◐ 3 degradado · ○ 4 offline (simulação local)</text>
+<text x="44" y="438" font-family="monospace" font-size="12" fill="#c7d3de">Go 8</text>
+<rect x="44" y="444" width="180" height="12" rx="3" fill="#232f3a"/>
+<rect x="44" y="444" width="160" height="12" rx="3" fill="#00add8"/>
+<text x="262" y="438" font-family="monospace" font-size="12" fill="#c7d3de">TypeScript 7</text>
+<rect x="262" y="444" width="180" height="12" rx="3" fill="#232f3a"/>
+<rect x="262" y="444" width="140" height="12" rx="3" fill="#3178c6"/>
+<text x="480" y="438" font-family="monospace" font-size="12" fill="#c7d3de">Python 7</text>
+<rect x="480" y="444" width="180" height="12" rx="3" fill="#232f3a"/>
+<rect x="480" y="444" width="140" height="12" rx="3" fill="#e8c33a"/>
+<text x="698" y="438" font-family="monospace" font-size="12" fill="#c7d3de">Rust 7</text>
+<rect x="698" y="444" width="180" height="12" rx="3" fill="#232f3a"/>
+<rect x="698" y="444" width="140" height="12" rx="3" fill="#dea584"/>
+<text x="44" y="526" font-family="monospace" font-size="11" fill="#93a5b5">sonda real só a pedido do usuário, só 127.0.0.1:NNN0/api/health · catálogo de 29 agentes, portas 6000–6280</text>
+</svg>
