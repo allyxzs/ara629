@@ -1,0 +1,250 @@
+{
+  "faixa": "600–628",
+  "estatisticas": {
+    "total": 29,
+    "porLinguagem": {
+      "Go": 8,
+      "TypeScript": 7,
+      "Python": 7,
+      "Rust": 7
+    },
+    "portas": {
+      "primeira": 6000,
+      "ultima": 6280
+    }
+  },
+  "agentes": [
+    {
+      "numero": 600,
+      "nome": "Orquestrador",
+      "funcao": "Workflows visuais que conectam serviços e agentes",
+      "linguagem": "Go",
+      "porta": 6000,
+      "objeto": "mesa de manobra ferroviária"
+    },
+    {
+      "numero": 601,
+      "nome": "Sincronizador de Arquivos",
+      "funcao": "Pastas espelhadas entre dispositivos e nuvens",
+      "linguagem": "TypeScript",
+      "porta": 6010,
+      "objeto": "dois armários de arquivo frente a frente"
+    },
+    {
+      "numero": 602,
+      "nome": "Ponte de Calendários",
+      "funcao": "Agendas unificadas sem conflito",
+      "linguagem": "Python",
+      "porta": 6020,
+      "objeto": "ponte pênsil sobre o rio"
+    },
+    {
+      "numero": 603,
+      "nome": "Ponte de Mensagens",
+      "funcao": "Caixa única para vários canais",
+      "linguagem": "Rust",
+      "porta": 6030,
+      "objeto": "tubos pneumáticos de correio interno"
+    },
+    {
+      "numero": 604,
+      "nome": "Webhooks Hub",
+      "funcao": "Receba, filtre e roteie webhooks com histórico",
+      "linguagem": "Go",
+      "porta": 6040,
+      "objeto": "painel de campainhas de hotel"
+    },
+    {
+      "numero": 605,
+      "nome": "Agendador Universal",
+      "funcao": "Tarefas programadas",
+      "linguagem": "TypeScript",
+      "porta": 6050,
+      "objeto": "torre do relógio"
+    },
+    {
+      "numero": 606,
+      "nome": "Monitor de Mudanças",
+      "funcao": "Alerta quando página ou preço muda",
+      "linguagem": "Python",
+      "porta": 6060,
+      "objeto": "vitrine vigiada com lupa"
+    },
+    {
+      "numero": 607,
+      "nome": "Backup Automático",
+      "funcao": "Cópias programadas e verificadas",
+      "linguagem": "Rust",
+      "porta": 6070,
+      "objeto": "despensa de conservas"
+    },
+    {
+      "numero": 608,
+      "nome": "Publicador Multicanal",
+      "funcao": "Um conteúdo, todas as redes",
+      "linguagem": "Go",
+      "porta": 6080,
+      "objeto": "prelo tipográfico"
+    },
+    {
+      "numero": 609,
+      "nome": "Coletor de Feeds",
+      "funcao": "RSS, APIs e páginas num rio único",
+      "linguagem": "TypeScript",
+      "porta": 6090,
+      "objeto": "mapa hidrográfico"
+    },
+    {
+      "numero": 610,
+      "nome": "Transformador de Dados",
+      "funcao": "ETL visual de planilhas, APIs e bancos",
+      "linguagem": "Python",
+      "porta": 6100,
+      "objeto": "refinaria de tubulações"
+    },
+    {
+      "numero": 611,
+      "nome": "Notificações Inteligentes",
+      "funcao": "Alertas certos, sem spam",
+      "linguagem": "Rust",
+      "porta": 6110,
+      "objeto": "caixa de correio com bandeirinhas"
+    },
+    {
+      "numero": 612,
+      "nome": "Formulários Vivos",
+      "funcao": "Respostas na planilha e no CRM",
+      "linguagem": "Go",
+      "porta": 6120,
+      "objeto": "prancheta de recepção"
+    },
+    {
+      "numero": 613,
+      "nome": "CRM Leve",
+      "funcao": "Clientes, conversas e follow-ups",
+      "linguagem": "TypeScript",
+      "porta": 6130,
+      "objeto": "rolodex giratório"
+    },
+    {
+      "numero": 614,
+      "nome": "Faturas Automáticas",
+      "funcao": "Cobrança, lembrete e conciliação",
+      "linguagem": "Python",
+      "porta": 6140,
+      "objeto": "caixa registradora antiga"
+    },
+    {
+      "numero": 615,
+      "nome": "Relatórios Programados",
+      "funcao": "Resumos no e-mail e no chat",
+      "linguagem": "Rust",
+      "porta": 6150,
+      "objeto": "boletim telegráfico"
+    },
+    {
+      "numero": 616,
+      "nome": "Arquivador de Chats",
+      "funcao": "Conversas salvas e pesquisáveis",
+      "linguagem": "Go",
+      "porta": 6160,
+      "objeto": "arquivo de gavetas"
+    },
+    {
+      "numero": 617,
+      "nome": "Sincronizador de Notas",
+      "funcao": "Notas iguais em todos os apps",
+      "linguagem": "TypeScript",
+      "porta": 6170,
+      "objeto": "cadernos ligados por barbante"
+    },
+    {
+      "numero": 618,
+      "nome": "Ponte GitHub",
+      "funcao": "Issues, PRs e releases no fluxo",
+      "linguagem": "Python",
+      "porta": 6180,
+      "objeto": "quadro de oficina"
+    },
+    {
+      "numero": 619,
+      "nome": "Ponte Social",
+      "funcao": "Métricas e posts num só lugar",
+      "linguagem": "Rust",
+      "porta": 6190,
+      "objeto": "outdoor luminoso de praça"
+    },
+    {
+      "numero": 620,
+      "nome": "Ponte IoT",
+      "funcao": "Sensores e dispositivos",
+      "linguagem": "Go",
+      "porta": 6200,
+      "objeto": "painel de caldeira"
+    },
+    {
+      "numero": 621,
+      "nome": "RPA Pessoal",
+      "funcao": "Robôs para tarefas repetitivas no navegador",
+      "linguagem": "TypeScript",
+      "porta": 6210,
+      "objeto": "autômato de relógio"
+    },
+    {
+      "numero": 622,
+      "nome": "Fila de Tarefas",
+      "funcao": "Background, retry e histórico",
+      "linguagem": "Python",
+      "porta": 6220,
+      "objeto": "esteira de fábrica"
+    },
+    {
+      "numero": 623,
+      "nome": "Regras Se-Então",
+      "funcao": "Automações em linguagem natural",
+      "linguagem": "Rust",
+      "porta": 6230,
+      "objeto": "fileira de dominós"
+    },
+    {
+      "numero": 624,
+      "nome": "Extrator de Anexos",
+      "funcao": "Anexos de e-mail organizados",
+      "linguagem": "Go",
+      "porta": 6240,
+      "objeto": "mesa de triagem postal"
+    },
+    {
+      "numero": 625,
+      "nome": "Organizador Pro",
+      "funcao": "Downloads e pastas por regras vivas",
+      "linguagem": "TypeScript",
+      "porta": 6250,
+      "objeto": "guarda-roupa de prateleiras"
+    },
+    {
+      "numero": 626,
+      "nome": "Migração de Contas",
+      "funcao": "Troque de serviço levando os dados",
+      "linguagem": "Python",
+      "porta": 6260,
+      "objeto": "estação de embarque"
+    },
+    {
+      "numero": 627,
+      "nome": "Espelho de Sites",
+      "funcao": "Cópias navegáveis de páginas",
+      "linguagem": "Rust",
+      "porta": 6270,
+      "objeto": "espelho de moldura dourada"
+    },
+    {
+      "numero": 628,
+      "nome": "Sentinela Web",
+      "funcao": "Disponibilidade e mudanças de sites",
+      "linguagem": "Go",
+      "porta": 6280,
+      "objeto": "guarita com radar circular"
+    }
+  ]
+}
